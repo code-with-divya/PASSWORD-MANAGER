@@ -15,28 +15,28 @@ PassOP is a modern, secure password management solution designed to help you kee
 
 ## 📸 Screenshots
 
-### Login Page
-![image](https://github.com/user-attachments/assets/5a894dc2-640b-4074-b506-e84d41228bfe)
+<!-- ### Login Page
+![image](https://github.com/user-attachments/assets/5a894dc2-640b-4074-b506-e84d41228bfe) -->
 
 *Secure login interface with email and password*
 
-### Register Page
-![image](https://github.com/user-attachments/assets/01fe9d07-cfc9-47c6-82f3-f9bb04db994d)
+<!-- ### Register Page
+![image](https://github.com/user-attachments/assets/01fe9d07-cfc9-47c6-82f3-f9bb04db994d) -->
 
 *User registration with email and password*
-
+<!-- 
 ### Dashboard
-![image](https://github.com/user-attachments/assets/6e335b8d-fa9e-43f0-8b26-4357e917d68a)
+![image](https://github.com/user-attachments/assets/6e335b8d-fa9e-43f0-8b26-4357e917d68a) -->
 
 *Main dashboard showing stored passwords and management interface*
-
+<!-- 
 ### About Page
-![image](https://github.com/user-attachments/assets/1a2d05f5-fd7e-40f9-9710-baf9f2b92fd4)
+![image](https://github.com/user-attachments/assets/1a2d05f5-fd7e-40f9-9710-baf9f2b92fd4) -->
 
 *Information about PassOP and its features*
 
-### Contact Page
-![image](https://github.com/user-attachments/assets/98efd140-3809-449a-98d6-39fc46997129)
+<!-- ### Contact Page
+![image](https://github.com/user-attachments/assets/98efd140-3809-449a-98d6-39fc46997129) -->
 
 *Developer contact information and skills*
 
@@ -141,13 +141,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Developer
 
-Created by [Suraj Sonawane](https://github.com/Suraj051198)
+Created by [Divya Gawade](https://github.com/code-with-divya)
 
 ## 📞 Contact
 
-- Email: surajsonawane051198@gmail.com
-- GitHub: [Suraj051198](https://github.com/Suraj051198)
-- Portfolio: [https://suraj05-portfolio.netlify.app/](https://suraj05-portfolio.netlify.app/)
+- Email: divyagawade15@gmail.com
+- GitHub: https://github.com/code-with-divya
+- Portfolio: 
 
 ---
 
