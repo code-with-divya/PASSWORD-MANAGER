@@ -41,7 +41,8 @@ PassOP is a modern, secure password management solution designed to help you kee
 *Information about PassOP and its features*
 
  ### Contact Page
-![image](https://github.com/user-attachments/assets/98efd140-3809-449a-98d6-39fc46997129) 
+<img width="1333" height="638" alt="contact" src="https://github.com/user-attachments/assets/182fcec1-c719-4fc7-a4ec-02e4c2942b2a" />
+
 
 *Developer contact information and skills*
 
