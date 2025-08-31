@@ -23,7 +23,8 @@ PassOP is a modern, secure password management solution designed to help you kee
 *Secure login interface with email and password*
 
  ### Register Page
-![image](https://github.com/user-attachments/assets/01fe9d07-cfc9-47c6-82f3-f9bb04db994d) 
+<img width="1330" height="612" alt="register" src="https://github.com/user-attachments/assets/b0b709fe-e688-4987-a820-6a3fe1c93dd7" />
+
 
 *User registration with email and password*
 
